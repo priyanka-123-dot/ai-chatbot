@@ -1,0 +1,24 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey"],
+      "responses": ["Hello!", "Hi there!", "Hey! How can I help?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "see you", "goodbye"],
+      "responses": ["Bye!", "See you later!", "Take care!"]
+    },
+    {
+      "tag": "college",
+      "patterns": ["college name", "which college", "about college"],
+      "responses": ["This is XYZ Engineering College."]
+    },
+    {
+      "tag": "admission",
+      "patterns": ["admission process", "how to apply", "admission details"],
+      "responses": ["Admissions are through entrance exams."]
+    }
+  ]
+}
